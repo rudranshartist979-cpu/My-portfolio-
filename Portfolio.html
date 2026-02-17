@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic & Achievement Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2b6cb0;
+            --accent: #f6ad55;
+            --bg: #f7fafc;
+            --text: #2d3748;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--accent);
+            padding-left: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--secondary);
+        }
+
+        .highlight {
+            color: var(--secondary);
+            font-weight: 700;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        td {
+            padding: 8px 0;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .score {
+            text-align: right;
+            font-weight: 600;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Portfolio of Excellence</h1>
+        <p>Academic & Extracurricular Profile</p>
+    </header>
+
+    <div class="section">
+        <h2 class="section-title">I. Academic Profile</h2>
+        <div class="card">
+            <span class="badge">CBSE 2025</span>
+            <p><strong>Secondary School Examination</strong></p>
+            <p>Aggregate Result: <span class="highlight" style="font-size: 1.2rem;">94.2%</span></p>
+            
+            <table>
+                <tr><td>Computer Applications</td><td class="score">98/100 (A1)</td></tr>
+                <tr><td>Social Science</td><td class="score">95/100 (A1)</td></tr>
+                <tr><td>English Language & Literature</td><td class="score">94/100 (A1)</td></tr>
+                <tr><td>Hindi Course-A</td><td class="score">93/100 (A1)</td></tr>
+                <tr><td>Science</td><td class="score">91/100 (A1)</td></tr>
+            </table>
+        </div>
+        <div style="margin-top: 20px;">
+            <h3>Awards & Honors</h3>
+            <ul>
+                <li><strong>Mathematics:</strong> 1st Position - Sankul Level Festival (2025-26)</li>
+                <li><strong>General Knowledge:</strong> 3rd Position - Gitanushilanam '25, IIT Kanpur</li>
+                <li><strong>Public Speaking:</strong> Participant - CBSE Kanpur Sahodaya Hindi Debate</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">II. Leadership & Military Training</h2>
+        <div class="grid">
+            <div class="card">
+                <p class="badge">NCC</p>
+                <p><strong>54 UP BN NCC, Kanpur</strong></p>
+                <p><small>Reg No: UP/2023/JDA/493149</small></p>
+                <p style="margin-top:10px;">🏆 1st Place: Cultural Music Programme (CATC-192)</p>
+            </div>
+            <div class="card">
+                <p class="badge">Civic Engagement</p>
+                <p><strong>Youth Parliament (Samvaadpeeth)</strong></p>
+                <p>V.S.S.D. College, Kanpur (Jan 2026)</p>
+                <p style="margin-top:10px; font-size: 0.9rem; color: #666;">CII & Yi Certificate of Appreciation for Nation Building.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">III. Musical Proficiency</h2>
+        <p style="margin-bottom: 15px; font-weight: 600;">Prayag Sangeet Samiti, Allahabad (2024-25)</p>
+        <div class="grid">
+            <div class="card">
+                <p><strong>Tabla (Junior Diploma)</strong></p>
+                <p class="highlight">1st Division with Distinction</p>
+            </div>
+            <div class="card">
+                <p><strong>Synthesizer (3rd Year)</strong></p>
+                <p class="highlight">Distinction in Theory (47/50)</p>
+            </div>
+            <div class="card">
+                <p><strong>Vocal Music (3rd Year)</strong></p>
+                <p class="highlight">First Division</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">IV. Athletics & Cultural Achievements</h2>
+        <div class="grid">
+            <div class="card">
+                <p><strong>Martial Arts</strong></p>
+                <p>Blue Belt (Blue Kyu) - Goju-Ryu Karate-Do</p>
+            </div>
+            <div class="card">
+                <p><strong>Basketball</strong></p>
+                <p>34th Regional Sports Competition (Vidya Bharti)</p>
+            </div>
+            <div class="card">
+                <p><strong>Cultural Arts</strong></p>
+                <ul>
+                    <li>1st Place - Jhanki Competition (2022)</li>
+                    <li>Kavi Darbar Poetry Recital (2022-23)</li>
+                    <li>Tulsi Jayanti Mahotsav (2025)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
